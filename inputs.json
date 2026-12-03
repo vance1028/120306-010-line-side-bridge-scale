@@ -1,0 +1,141 @@
+{
+  "lifts": [
+    {
+      "id": "L1",
+      "kind": "total"
+    },
+    {
+      "id": "L2",
+      "kind": "split"
+    }
+  ],
+  "wires": [
+    {
+      "id": "e1",
+      "unit": "L1",
+      "boot": "a",
+      "kind": "total",
+      "task": "M1",
+      "time": [
+        5,
+        9
+      ],
+      "kg": 18
+    },
+    {
+      "id": "e2",
+      "unit": "L2",
+      "boot": "b",
+      "kind": "force",
+      "task": "M1",
+      "side": "left",
+      "time": [
+        8,
+        11
+      ],
+      "kg": 8
+    },
+    {
+      "id": "e3",
+      "unit": "L2",
+      "boot": "b",
+      "kind": "force",
+      "task": "M1",
+      "side": "right",
+      "time": [
+        12,
+        14
+      ],
+      "kg": 9
+    }
+  ],
+  "holds": [
+    {
+      "task": "M1",
+      "frame": "F1",
+      "required": [
+        "left",
+        "right"
+      ],
+      "held": [
+        "L1",
+        "L2"
+      ]
+    },
+    {
+      "task": "M2",
+      "frame": "F2",
+      "required": [
+        "left"
+      ],
+      "held": []
+    }
+  ],
+  "floor": [
+    {
+      "id": "l",
+      "kind": "landed",
+      "task": "M1",
+      "at": 16
+    },
+    {
+      "id": "u",
+      "kind": "unhook",
+      "unit": "L1",
+      "task": "M1",
+      "at": 17
+    },
+    {
+      "id": "s",
+      "kind": "stored",
+      "unit": "L1",
+      "at": 20
+    }
+  ],
+  "goods": [
+    {
+      "id": "ack1",
+      "task": "M1",
+      "kind": "accepted",
+      "at": 19,
+      "point": "B"
+    }
+  ],
+  "ground": [
+    {
+      "id": "m1",
+      "task": "M1",
+      "end": "right",
+      "kind": "supported",
+      "at": 10
+    },
+    {
+      "id": "m2",
+      "task": "M1",
+      "end": "left",
+      "kind": "supported",
+      "at": 16
+    }
+  ],
+  "requests": [
+    {
+      "id": "n1",
+      "task": "M1",
+      "site": "A",
+      "dest": "B",
+      "needs": [
+        "left",
+        "right"
+      ]
+    },
+    {
+      "id": "n2",
+      "task": "M2",
+      "site": "B",
+      "dest": "C",
+      "needs": [
+        "left"
+      ]
+    }
+  ]
+}
