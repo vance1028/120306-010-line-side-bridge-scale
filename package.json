@@ -7,6 +7,9 @@
     "node": ">=24 <25"
   },
   "scripts": {
-    "test": "node --test"
+    "test": "node --test",
+    "device:a": "node tools/device.mjs inputs.json",
+    "device:b": "node tools/device.mjs inputs-b.json",
+    "reconcile": "node tools/admin.mjs inputs.json inputs-b.json"
   }
 }

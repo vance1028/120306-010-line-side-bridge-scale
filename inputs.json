@@ -1,4 +1,10 @@
 {
+  "station": [
+    {
+      "id": "A",
+      "role": "sender"
+    }
+  ],
   "lifts": [
     {
       "id": "L1",
@@ -47,6 +53,56 @@
         14
       ],
       "kg": 9
+    },
+    {
+      "id": "e4",
+      "unit": "L1",
+      "boot": "g",
+      "kind": "total",
+      "task": "M2",
+      "time": [
+        22,
+        23
+      ],
+      "kg": 18
+    },
+    {
+      "id": "e5",
+      "unit": "L1",
+      "boot": "f",
+      "kind": "total",
+      "task": "M2",
+      "time": [
+        24,
+        27
+      ],
+      "kg": 19
+    }
+  ],
+  "witness": [
+    {
+      "id": "w1",
+      "unit": "L1",
+      "boot": "a",
+      "task": "M1",
+      "from": 4,
+      "to": 10
+    },
+    {
+      "id": "w2",
+      "unit": "L2",
+      "boot": "b",
+      "task": "M1",
+      "from": 7,
+      "to": 15
+    },
+    {
+      "id": "w3",
+      "unit": "L1",
+      "boot": "f",
+      "task": "M2",
+      "from": 23,
+      "to": 28
     }
   ],
   "holds": [
@@ -68,7 +124,9 @@
       "required": [
         "left"
       ],
-      "held": []
+      "held": [
+        "L1"
+      ]
     }
   ],
   "floor": [
@@ -86,19 +144,45 @@
       "at": 17
     },
     {
+      "id": "u2",
+      "kind": "unhook",
+      "unit": "L2",
+      "task": "M1",
+      "at": 17
+    },
+    {
       "id": "s",
       "kind": "stored",
       "unit": "L1",
-      "at": 20
-    }
-  ],
-  "goods": [
-    {
-      "id": "ack1",
       "task": "M1",
-      "kind": "accepted",
-      "at": 19,
-      "point": "B"
+      "at": 20
+    },
+    {
+      "id": "s2",
+      "kind": "stored",
+      "unit": "L2",
+      "task": "M1",
+      "at": 19
+    },
+    {
+      "id": "l2",
+      "kind": "landed",
+      "task": "M2",
+      "at": 30
+    },
+    {
+      "id": "u3",
+      "kind": "unhook",
+      "unit": "L1",
+      "task": "M2",
+      "at": 31
+    },
+    {
+      "id": "s3",
+      "kind": "stored",
+      "unit": "L1",
+      "task": "M2",
+      "at": 32
     }
   ],
   "ground": [
@@ -115,6 +199,54 @@
       "end": "left",
       "kind": "supported",
       "at": 16
+    },
+    {
+      "id": "m3",
+      "task": "M2",
+      "end": "left",
+      "kind": "supported",
+      "point": "B-dock",
+      "at": 28
+    }
+  ],
+  "goods": [
+    {
+      "id": "ack1",
+      "task": "M1",
+      "kind": "accepted",
+      "at": 19,
+      "point": "B"
+    },
+    {
+      "id": "ack2",
+      "task": "M2",
+      "kind": "accepted",
+      "at": 29,
+      "point": "B",
+      "kg": 19
+    }
+  ],
+  "portable": [],
+  "faults": [],
+  "passages": [],
+  "commands": [
+    {
+      "id": "c1",
+      "task": "M1",
+      "unit": "L1",
+      "at": 4
+    },
+    {
+      "id": "c2",
+      "task": "M1",
+      "unit": "L2",
+      "at": 7
+    },
+    {
+      "id": "c3",
+      "task": "M2",
+      "unit": "L1",
+      "at": 23
     }
   ],
   "requests": [
@@ -126,7 +258,8 @@
       "needs": [
         "left",
         "right"
-      ]
+      ],
+      "at": 2
     },
     {
       "id": "n2",
@@ -135,7 +268,8 @@
       "dest": "C",
       "needs": [
         "left"
-      ]
+      ],
+      "at": 21
     }
   ]
 }

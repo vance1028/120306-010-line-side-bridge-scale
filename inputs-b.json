@@ -1,0 +1,391 @@
+{
+  "station": [
+    {
+      "id": "B",
+      "role": "receiver"
+    }
+  ],
+  "lifts": [
+    {
+      "id": "L1",
+      "kind": "total"
+    },
+    {
+      "id": "L2",
+      "kind": "split"
+    }
+  ],
+  "wires": [
+    {
+      "id": "e6",
+      "unit": "L1",
+      "boot": "h",
+      "kind": "total",
+      "task": "M3",
+      "time": [
+        35,
+        36
+      ],
+      "kg": 12
+    },
+    {
+      "id": "e7",
+      "unit": "L1",
+      "boot": "h",
+      "kind": "total",
+      "task": "M3",
+      "time": [
+        37,
+        38
+      ],
+      "kg": 12
+    },
+    {
+      "id": "e8",
+      "unit": "L1",
+      "boot": "h2",
+      "kind": "total",
+      "task": "M3",
+      "time": [
+        39,
+        40
+      ],
+      "kg": 12
+    },
+    {
+      "id": "e9",
+      "unit": "L2",
+      "boot": "b",
+      "kind": "force",
+      "task": "M4",
+      "side": "left",
+      "time": [
+        47,
+        49
+      ],
+      "kg": 8
+    },
+    {
+      "id": "e10",
+      "unit": "L2",
+      "boot": "b",
+      "kind": "force",
+      "task": "M4",
+      "side": "right",
+      "time": [
+        48,
+        50
+      ],
+      "kg": 9
+    },
+    {
+      "id": "e11",
+      "unit": "L2",
+      "boot": "b2",
+      "kind": "force",
+      "task": "M4",
+      "side": "right",
+      "time": [
+        44,
+        46
+      ],
+      "kg": 9
+    },
+    {
+      "id": "e12",
+      "unit": "L2",
+      "boot": "k",
+      "kind": "force",
+      "task": "M6",
+      "side": "left",
+      "time": [
+        57,
+        59
+      ],
+      "kg": 8
+    },
+    {
+      "id": "e13",
+      "unit": "L2",
+      "boot": "k",
+      "kind": "force",
+      "task": "M6",
+      "side": "right",
+      "time": [
+        57,
+        59
+      ],
+      "kg": 9
+    }
+  ],
+  "witness": [
+    {
+      "id": "w4",
+      "unit": "L1",
+      "boot": "h",
+      "task": "M3",
+      "from": 34,
+      "to": 38
+    },
+    {
+      "id": "w5",
+      "unit": "L2",
+      "boot": "b",
+      "task": "M4",
+      "from": 46,
+      "to": 51
+    },
+    {
+      "id": "w6",
+      "unit": "L2",
+      "boot": "k",
+      "task": "M6",
+      "from": 56,
+      "to": 60
+    }
+  ],
+  "holds": [
+    {
+      "task": "M3",
+      "frame": "F3",
+      "required": [
+        "left"
+      ],
+      "held": [
+        "L1"
+      ]
+    },
+    {
+      "task": "M4",
+      "frame": "F4",
+      "required": [
+        "left",
+        "right"
+      ],
+      "held": [
+        "L2"
+      ]
+    },
+    {
+      "task": "M6",
+      "frame": "F6",
+      "required": [
+        "left",
+        "right"
+      ],
+      "held": [
+        "L2"
+      ]
+    },
+    {
+      "task": "M7",
+      "frame": "F7",
+      "required": [
+        "left",
+        "right"
+      ],
+      "held": []
+    }
+  ],
+  "floor": [
+    {
+      "id": "l3",
+      "kind": "landed",
+      "task": "M3",
+      "at": 39
+    },
+    {
+      "id": "s4",
+      "kind": "stored",
+      "unit": "L1",
+      "task": "M3",
+      "at": 41
+    },
+    {
+      "id": "l4",
+      "kind": "landed",
+      "task": "M4",
+      "at": 52
+    },
+    {
+      "id": "u4",
+      "kind": "unhook",
+      "unit": "L2",
+      "task": "M4",
+      "at": 53
+    },
+    {
+      "id": "s5",
+      "kind": "stored",
+      "unit": "L2",
+      "task": "M4",
+      "at": 54
+    }
+  ],
+  "ground": [
+    {
+      "id": "m4",
+      "task": "M3",
+      "end": "left",
+      "kind": "supported",
+      "point": "B-bay",
+      "at": 39
+    },
+    {
+      "id": "m5",
+      "task": "M4",
+      "end": "right",
+      "kind": "supported",
+      "at": 45
+    },
+    {
+      "id": "m6",
+      "task": "M4",
+      "end": "right",
+      "kind": "released",
+      "at": 47
+    }
+  ],
+  "goods": [
+    {
+      "id": "ack3",
+      "task": "M3",
+      "kind": "accepted",
+      "at": 40,
+      "point": "B",
+      "kg": 12
+    },
+    {
+      "id": "ack4",
+      "task": "M4",
+      "kind": "accepted",
+      "at": 53,
+      "point": "C",
+      "kg": 17
+    }
+  ],
+  "portable": [
+    {
+      "id": "p1",
+      "kind": "landed",
+      "task": "M3",
+      "at": 38,
+      "kg": 12
+    },
+    {
+      "id": "p2",
+      "kind": "unhook",
+      "task": "M3",
+      "hook": "L1",
+      "at": 40,
+      "kg": 0
+    }
+  ],
+  "faults": [
+    {
+      "id": "f1",
+      "unit": "L1",
+      "boot": "h",
+      "task": "M3",
+      "at": 38,
+      "reason": "sensor-damaged"
+    }
+  ],
+  "passages": [
+    {
+      "id": "q1",
+      "task": "M4",
+      "point": "midway-gate",
+      "at": 46
+    },
+    {
+      "id": "q2",
+      "task": "M3",
+      "point": "old-route-gate",
+      "at": 43,
+      "late": true
+    },
+    {
+      "id": "q3",
+      "task": "M6",
+      "point": "midway-gate",
+      "at": 59
+    }
+  ],
+  "commands": [
+    {
+      "id": "c4",
+      "task": "M3",
+      "unit": "L1",
+      "at": 34
+    },
+    {
+      "id": "c5",
+      "task": "M4",
+      "unit": "L2",
+      "at": 45
+    },
+    {
+      "id": "c6",
+      "task": "M6",
+      "unit": "L2",
+      "at": 56
+    }
+  ],
+  "requests": [
+    {
+      "id": "n3",
+      "task": "M3",
+      "site": "A",
+      "dest": "B",
+      "needs": [
+        "left"
+      ],
+      "at": 33
+    },
+    {
+      "id": "n4",
+      "task": "M4",
+      "site": "B",
+      "dest": "C",
+      "needs": [
+        "left",
+        "right"
+      ],
+      "at": 42
+    },
+    {
+      "id": "n5",
+      "task": "M5",
+      "site": "B",
+      "dest": "C",
+      "needs": [
+        "left",
+        "right"
+      ],
+      "at": 47
+    },
+    {
+      "id": "n6",
+      "task": "M6",
+      "site": "B",
+      "dest": "C",
+      "needs": [
+        "left",
+        "right"
+      ],
+      "at": 55
+    },
+    {
+      "id": "n7",
+      "task": "M7",
+      "site": "B",
+      "dest": "C",
+      "needs": [
+        "left",
+        "right"
+      ],
+      "at": 60
+    }
+  ]
+}
